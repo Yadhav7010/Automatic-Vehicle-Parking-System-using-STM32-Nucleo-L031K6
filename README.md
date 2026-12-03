@@ -83,6 +83,9 @@ The parking-slot information is also displayed on the **Wokwi Serial Monitor** u
      Parking Full      Serial Monitor
       Indicator        Parking Status
 ~~~
+##CIRCUIT 
+<img width="1192" height="570" alt="image" src="https://github.com/user-attachments/assets/85f20d16-5671-43b5-85b7-eecb93326230" />
+
 
 ---
 
